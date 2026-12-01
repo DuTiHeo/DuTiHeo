@@ -27,7 +27,7 @@
       <ul>
         <li> Mình hiện tại là sinh viên năm 3 khoa CNTT thuộc trường NCT trong NEU và là thành viên Gen13 CLB Sáo Trúc Bách Khoa </li>
         <li> Mình quê ở Vĩnh Phúc, gần hồ Đại Lải nếu bạn có biết nhaa </li>
-        <li> Cảm ơn vì đã đọc những dòng giới thiệu vô nghĩa trên </li>
+        <li> Cảm ơn bạn vì đã quan tâm đến mình nha </li>
       </ul>
       <p><i>Thân ái, DuTiHeo</i></p>
     </td>
